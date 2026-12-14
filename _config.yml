@@ -8,10 +8,10 @@ description: >
 email: "[lab-email@your-university.edu]"
 repository_url: "https://github.com/ma-ham/beacon-research-lab"
 
-# The site lives at https://www.beaconlab.com (custom domain set in Settings > Pages).
-# To go back to the GitHub address, set url to "https://ma-ham.github.io" and baseurl to "/beacon-research-lab".
-url: "https://www.beaconlab.com"
-baseurl: ""
+# The site lives at https://ma-ham.github.io/beacon-research-lab/
+# To use a custom domain later: add it in Settings > Pages, set url to the domain and baseurl to "".
+url: "https://ma-ham.github.io"
+baseurl: "/beacon-research-lab"
 
 # Lab details shown in the footer and on the Contact page
 lab:

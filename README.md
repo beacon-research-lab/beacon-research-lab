@@ -1,6 +1,6 @@
 # Beacon Research Lab website
 
-Live site: https://www.beaconlab.com
+Live site: https://ma-ham.github.io/beacon-research-lab/
 
 A [Jekyll](https://jekyllrb.com) site for the Beacon Research Lab, following the lab-website template described at
 [uslc-lab.github.io/aboutwebsite.html](https://uslc-lab.github.io/aboutwebsite.html) (itself adapted from [Allan Lab](https://www.allanlab.org)).
@@ -35,16 +35,16 @@ Placeholders are written in `[square brackets]`. Search the repo for `[` to find
 ```bash
 bundle install
 bundle exec jekyll serve
-# open http://localhost:4000/
+# open http://localhost:4000/beacon-research-lab/
 ```
 
 ## Custom domain
 
-The site uses **www.beaconlab.com**, set under **Settings → Pages → Custom domain**. DNS needs:
+To use a domain such as **www.beaconlab.com**, add it under **Settings → Pages → Custom domain**, set `url` to the domain and `baseurl: ""`. DNS needs:
 - `www` → **CNAME** record pointing to `ma-ham.github.io` (not an A record)
 - `beaconlab.com` (apex) → **A** records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 
-`url` and `baseurl` in `_config.yml` must match the domain.
+
 
 ## License
 
