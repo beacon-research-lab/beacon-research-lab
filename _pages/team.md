@@ -16,7 +16,7 @@ lead: "The people behind the Beacon Research Lab."
 <h2>{{ group }}</h2>
 <div class="team-grid">
 {% for member in people %}
-<div class="member-card">
+<div class="member-card{% if group == "Principal Investigator" %} featured{% endif %}">
 <img src="{{ '/images/team/' | append: member.photo | relative_url }}" alt="Photo of {{ member.name }}" class="member-photo">
 <div>
 <h3>{{ member.name }}</h3>

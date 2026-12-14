@@ -15,7 +15,7 @@ baseurl: "/beacon-research-lab"
 
 # Lab details shown in the footer and on the Contact page
 lab:
-  pi_name: "[PI Name]"
+  pi_name: "Mark Hammond, MPH, PhD"
   department: "[Department Name]"
   department_url: "#"
   institution: "[University / Institution Name]"

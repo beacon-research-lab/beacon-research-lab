@@ -1,8 +1,8 @@
 # group must be one of: Principal Investigator, Staff and Postdocs, PhD Students, Students
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
-- name: "[PI Name]"
+- name: "Mark Hammond, MPH, PhD"
   group: Principal Investigator
-  role: "[Title, e.g. Associate Professor and Lab Director]"
+  role: "[Position], [Organization]"
   photo: placeholder.svg
   bio: "[Short biography: current position, background, research interests, notable awards.]"
   email: "[pi-email@your-university.edu]"

@@ -2,23 +2,19 @@
 // Logo: University of Oregon colors only (UO Green #007030, UO Yellow #FEE11A).
 // These live in images/logo.svg and images/favicon.svg, not in the site palette.
 //
-// Site palette: a two-color complementary scheme built around the logo.
-//   Indigo (hue ~234deg) is the complement of UO Yellow (hue ~54deg).
-//   Plum   (hue ~326deg) is the complement of UO Green  (hue ~146deg).
-// Each logo color sits opposite a site color on the color wheel, so the
-// green-and-yellow mark stands out against the indigo-and-plum site.
-// Everything else is a tint or shade of these two, plus neutrals.
+// Site palette: two light shades of orange, with warm neutrals.
+//   Apricot (very light) for the page chrome and cards.
+//   Peach   (light)      for the hero, banners, footer and highlights.
+// Text is a warm charcoal. Links use a deeper orange ("ember") only because
+// the light shades are too pale to read as text.
 // ---------------------------------------------------------------------------
-$indigo:       #232C6E;
-$indigo-deep:  #161C4A;
-$indigo-tint:  #EEF0F9;
-$plum:         #9E2A68;
-$plum-light:   #E58BBB;   // plum for use on dark indigo backgrounds
-$plum-tint:    #FBEFF5;
+$apricot:      #FFF4E8;
+$peach:        #FFDDBF;
+$ember:        #A9500F;   // text-only orange for links and small labels (WCAG AA on both shades)
 
-$ink:          #1B1D2A;
-$muted:        #555A6E;
-$line:         #E3E5EE;
+$ink:          #2A211C;
+$muted:        #6B5D54;
+$line:         #F0DDCB;
 
 $font-sans:  "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-serif: $font-sans;   // headings also use Mona Sans (set wider below)
@@ -26,23 +22,23 @@ $font-serif: $font-sans;   // headings also use Mona Sans (set wider below)
 // Bootstrap 3 overrides (must come before bootstrap import)
 $font-family-sans-serif: $font-sans;
 $font-size-base: 16px;
-$line-height-base: 1.6;
+$line-height-base: 1.65;
 $text-color: $ink;
-$link-color: $indigo;
-$link-hover-color: $plum;
+$link-color: $ember;
+$link-hover-color: $ink;
 $headings-font-family: $font-serif;
-$headings-font-weight: 700;
-$headings-color: $indigo;
+$headings-font-weight: 650;
+$headings-color: $ink;
 $navbar-height: 64px;
-$navbar-default-bg: $indigo-deep;
-$navbar-default-border: transparent;
-$navbar-default-link-color: rgba(255,255,255,.82);
-$navbar-default-link-hover-color: #fff;
-$navbar-default-link-active-color: #fff;
+$navbar-default-bg: $apricot;
+$navbar-default-border: $line;
+$navbar-default-link-color: $ink;
+$navbar-default-link-hover-color: $ember;
+$navbar-default-link-active-color: $ink;
 $navbar-default-link-active-bg: transparent;
-$navbar-default-brand-color: #fff;
-$navbar-default-brand-hover-color: #fff;
-$navbar-default-toggle-border-color: rgba(255,255,255,.3);
-$navbar-default-toggle-icon-bar-bg: #fff;
-$navbar-default-toggle-hover-bg: rgba(255,255,255,.08);
+$navbar-default-brand-color: $ink;
+$navbar-default-brand-hover-color: $ink;
+$navbar-default-toggle-border-color: $line;
+$navbar-default-toggle-icon-bar-bg: $ink;
+$navbar-default-toggle-hover-bg: $peach;
 $icon-font-path: "../fonts/";
