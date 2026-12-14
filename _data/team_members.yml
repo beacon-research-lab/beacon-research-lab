@@ -1,0 +1,41 @@
+# group must be one of: Principal Investigator, Staff and Postdocs, PhD Students, Students
+# Put photos in images/team/ (square images look best). Leave a field empty to hide it.
+- name: "[PI Name]"
+  group: Principal Investigator
+  role: "[Title, e.g. Associate Professor and Lab Director]"
+  photo: placeholder.svg
+  bio: "[Short biography: current position, background, research interests, notable awards.]"
+  email: "[pi-email@your-university.edu]"
+  website: "#"
+  scholar:
+  orcid:
+
+- name: "[Postdoc Name]"
+  group: Staff and Postdocs
+  role: "Postdoctoral Researcher"
+  photo: placeholder.svg
+  bio: "[Research focus in one or two sentences.]"
+  email:
+  website:
+
+- name: "[PhD Student Name]"
+  group: PhD Students
+  role: "PhD Student (since [Year])"
+  photo: placeholder.svg
+  bio: "[Research focus in one or two sentences.]"
+  email:
+  website:
+
+- name: "[PhD Student Name]"
+  group: PhD Students
+  role: "PhD Student (since [Year])"
+  photo: placeholder.svg
+  bio: "[Research focus in one or two sentences.]"
+  email:
+  website:
+
+- name: "[Student Name]"
+  group: Students
+  role: "Undergraduate Research Assistant"
+  photo: placeholder.svg
+  bio:

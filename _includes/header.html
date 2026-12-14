@@ -1,0 +1,25 @@
+<nav class="navbar navbar-default navbar-fixed-top beacon-nav" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/images/logo.svg' | relative_url }}" alt="" class="brand-logo">
+        <span>{{ site.title }}</span>
+      </a>
+    </div>
+    <div class="collapse navbar-collapse" id="navbar-collapse-1">
+      <ul class="nav navbar-nav navbar-right">
+        {% assign nav = "Home|/,Research|/research/,Team|/team/,Publications|/publications/,Projects|/projects/,News|/news/,Openings|/openings/,Contact|/contact/" | split: "," %}
+        {% for item in nav %}
+          {% assign parts = item | split: "|" %}
+          <li{% if page.url == parts[1] %} class="active"{% endif %}><a href="{{ parts[1] | relative_url }}">{{ parts[0] }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,76 @@
+# -----------------------------------------------------------------------------
+# Site settings: edit these first
+# -----------------------------------------------------------------------------
+title: Beacon Research Lab
+tagline: "[One-line lab tagline, e.g. Illuminating questions that matter]"
+description: >
+  Website of the Beacon Research Lab.
+email: "[lab-email@your-university.edu]"
+
+# The site lives at https://ma-ham.github.io/beacon-lab/
+# If you move it to a custom domain, set url to the domain and baseurl to "".
+url: "https://ma-ham.github.io"
+baseurl: "/beacon-lab"
+
+# Lab details shown in the footer and on the Contact page
+lab:
+  pi_name: "[PI Name]"
+  department: "[Department Name]"
+  department_url: "#"
+  institution: "[University / Institution Name]"
+  institution_url: "#"
+  address:
+    - "[Building, Room]"
+    - "[Street Address]"
+    - "[City, State/Region, Postcode]"
+    - "[Country]"
+  map_url: "#"
+
+include:
+  - _pages
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+sass:
+  sass_dir: _sass
+  quiet_deps: true
+  silence_deprecations: [import, slash-div, global-builtin, color-functions]
+  style: compressed
+
+plugins:
+  - jekyll-scholar
+
+markdown: kramdown
+highlighter: rouge
+excerpt_separator: "\n\n"
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  parse_block_html: true
+
+# -----------------------------------------------------------------------------
+# Jekyll Scholar (publication list from _bibliography/publications.bib)
+# -----------------------------------------------------------------------------
+scholar:
+  style: _bibliography/ieee-with-url-mod.csl
+  locale: en
+  source: _bibliography
+  bibliography: publications.bib
+  bibliography_template: bib
+  bibtex_filters: [latex, smallcaps, superscript]
+  replace_strings: true
+  join_strings: true
+  sort_by: year,month
+  order: descending
+  query: "@*"
+
+# BibTeX fields used only by the site; hidden from the "BIB" pop-out
+filtered_bibtex_keywords: [abbr, abstract, arxiv, published, pdf, selected, code, website, tag]

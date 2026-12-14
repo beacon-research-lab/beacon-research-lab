@@ -1,0 +1,9 @@
+# Featured publications shown at the top of the Publications page. Set highlight: 1 to show.
+- title: "[Featured Paper Title]"
+  description: "[Two-sentence plain-language summary of the finding.]"
+  authors: "[A. Author, B. Author, C. Author]"
+  image:
+  link:
+    url: "#"
+    display: "[Journal Name, Year]"
+  highlight: 1

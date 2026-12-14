@@ -1,0 +1,21 @@
+# key is used to link papers: add  tag = {key}  to a BibTeX entry to list it under that theme.
+- key: theme-one
+  title: "[Research Theme 1]"
+  summary: "[One-sentence summary shown on the home page.]"
+  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
+  members: "[Names]"
+  image:
+
+- key: theme-two
+  title: "[Research Theme 2]"
+  summary: "[One-sentence summary shown on the home page.]"
+  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
+  members: "[Names]"
+  image:
+
+- key: theme-three
+  title: "[Research Theme 3]"
+  summary: "[One-sentence summary shown on the home page.]"
+  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
+  members: "[Names]"
+  image:

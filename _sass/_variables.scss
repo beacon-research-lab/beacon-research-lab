@@ -1,0 +1,37 @@
+// Beacon palette: change these to rebrand the site
+$navy:        #0f2a44;
+$navy-deep:   #0a1e31;
+$amber:       #f5b041;
+$amber-dark:  #c98712;
+$signal:      #e0533d;
+$ink:         #1d2733;
+$muted:       #5b6b7c;
+$paper:       #f6f8fb;
+$line:        #e2e8f0;
+
+$font-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+// Bootstrap 3 overrides (must come before bootstrap import)
+$font-family-sans-serif: $font-sans;
+$font-size-base: 16px;
+$line-height-base: 1.6;
+$text-color: $ink;
+$link-color: #1f6fb2;
+$link-hover-color: $amber-dark;
+$headings-font-family: $font-serif;
+$headings-font-weight: 700;
+$headings-color: $navy;
+$navbar-height: 64px;
+$navbar-default-bg: $navy;
+$navbar-default-border: transparent;
+$navbar-default-link-color: rgba(255,255,255,.82);
+$navbar-default-link-hover-color: #fff;
+$navbar-default-link-active-color: $amber;
+$navbar-default-link-active-bg: transparent;
+$navbar-default-brand-color: #fff;
+$navbar-default-brand-hover-color: #fff;
+$navbar-default-toggle-border-color: rgba(255,255,255,.3);
+$navbar-default-toggle-icon-bar-bg: #fff;
+$navbar-default-toggle-hover-bg: rgba(255,255,255,.08);
+$icon-font-path: "../fonts/";

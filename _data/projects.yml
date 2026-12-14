@@ -1,0 +1,8 @@
+# ongoing: 1 for current projects, 0 for past ones
+- title: "[Project Title]"
+  period: "[2025–2028]"
+  funder: "[Funding Agency, Grant Program]"
+  lead: "[PI Name]"
+  members: "[Names]"
+  ongoing: 1
+  summary: "[Popular-science summary of the project's goals.]"

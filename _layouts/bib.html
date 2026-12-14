@@ -1,0 +1,16 @@
+<div class="pub-entry" id="{{ entry.key }}">
+  {{ reference }}
+  <div class="pub-links">
+    {% if entry.pdf %}<a class="pub-btn" href="{{ entry.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+    {% if entry.url %}<a class="pub-btn" href="{{ entry.url }}" target="_blank" rel="noopener">LINK</a>{% endif %}
+    {% if entry.doi %}<a class="pub-btn" href="https://doi.org/{{ entry.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+    {% if entry.arxiv %}<a class="pub-btn" href="https://arxiv.org/abs/{{ entry.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+    {% if entry.code %}<a class="pub-btn" href="{{ entry.code }}" target="_blank" rel="noopener">CODE</a>{% endif %}
+    {% if entry.abstract %}<a class="pub-btn" data-toggle="collapse" href="#{{ entry.key }}-abstract" role="button">ABS</a>{% endif %}
+    <a class="pub-btn" data-toggle="collapse" href="#{{ entry.key }}-bib" role="button">BIB</a>
+  </div>
+  {% if entry.abstract %}
+  <div class="collapse" id="{{ entry.key }}-abstract"><div class="pub-well">{{ entry.abstract }}</div></div>
+  {% endif %}
+  <div class="collapse" id="{{ entry.key }}-bib"><pre class="pub-well pub-bibtex">{{ entry.bibtex | hideCustomBibtex | xml_escape }}</pre></div>
+</div>

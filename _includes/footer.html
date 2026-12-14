@@ -1,0 +1,33 @@
+<footer id="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-5">
+        <div class="footer-brand">
+          <img src="{{ '/images/logo.svg' | relative_url }}" alt="" class="brand-logo">
+          <span>{{ site.title }}</span>
+        </div>
+        <p>We are part of the <a href="{{ site.lab.department_url }}">{{ site.lab.department }}</a> at <a href="{{ site.lab.institution_url }}">{{ site.lab.institution }}</a>.</p>
+        <p class="small">&copy; {{ site.time | date: '%Y' }} {{ site.title }}. Built with <a href="https://jekyllrb.com">Jekyll</a> from an open lab-website template. <a href="{{ '/aboutwebsite/' | relative_url }}">About this website</a>.</p>
+      </div>
+      <div class="col-sm-3">
+        <h5>Explore</h5>
+        <ul class="list-unstyled">
+          <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
+          <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+          <li><a href="{{ '/openings/' | relative_url }}">Join us</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-4">
+        <h5>Contact</h5>
+        <address>
+          {% for line in site.lab.address %}{{ line }}<br>{% endfor %}
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          {% if site.lab.map_url != "#" %}<br><a href="{{ site.lab.map_url }}">Map &amp; directions</a>{% endif %}
+        </address>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="{{ '/js/bootstrap.min.js' | relative_url }}"></script>

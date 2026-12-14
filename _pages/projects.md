@@ -1,0 +1,35 @@
+---
+title: Projects & Funding
+layout: page
+permalink: /projects/
+lead: "Funded projects and the organizations that support our work."
+---
+
+We are grateful to the following organizations for supporting our research:
+
+- [Funding agency 1](#)
+- [Funding agency 2](#)
+- [Internal university grant or center](#)
+
+{% assign ongoing = site.data.projects | where: "ongoing", 1 %}
+{% assign past = site.data.projects | where: "ongoing", 0 %}
+
+## Ongoing projects
+{% for project in ongoing %}
+<div class="project-card">
+<h3>{{ project.title }} <span class="period">{{ project.period }}</span></h3>
+<p class="meta"><strong>Funder:</strong> {{ project.funder }} &middot; <strong>Lead:</strong> {{ project.lead }}{% if project.members %} &middot; <strong>Team:</strong> {{ project.members }}{% endif %}</p>
+{{ project.summary | markdownify }}
+</div>
+{% endfor %}
+
+{% if past.size > 0 %}
+## Past projects
+{% for project in past %}
+<div class="project-card past">
+<h3>{{ project.title }} <span class="period">{{ project.period }}</span></h3>
+<p class="meta"><strong>Funder:</strong> {{ project.funder }} &middot; <strong>Lead:</strong> {{ project.lead }}</p>
+{{ project.summary | markdownify }}
+</div>
+{% endfor %}
+{% endif %}

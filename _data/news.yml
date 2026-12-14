@@ -1,0 +1,13 @@
+# Newest first. Set important: true to highlight an item.
+- date: "December 2026"
+  headline: "The **Beacon Research Lab website** is live!"
+  important: true
+
+- date: "[Month Year]"
+  headline: "[News item: e.g. a new paper accepted at [Venue]. Markdown links like [this](#) work here.]"
+
+- date: "[Month Year]"
+  headline: "[News item: e.g. welcome to our new PhD student [Name]!]"
+
+- date: "[Month Year]"
+  headline: "[News item: e.g. [Name] received the [Award].]"
