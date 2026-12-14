@@ -4,7 +4,7 @@
 @import "bootstrap";
 
 body { padding-top: 64px; background: #fff; -webkit-font-smoothing: antialiased; }
-h1, h2, h3, h4 { letter-spacing: -.01em; }
+h1, h2, h3, h4, h5, .navbar-brand, .footer-brand { font-stretch: 112%; letter-spacing: -.01em; }
 h2 { margin-top: 2em; font-size: 28px; }
 h3 { font-size: 21px; }
 .meta { color: $muted; font-size: 14px; }
