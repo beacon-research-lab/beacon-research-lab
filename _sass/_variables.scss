@@ -1,25 +1,24 @@
-// University of Oregon web palette (communications.uoregon.edu/web-colors)
-// Primary: UO Green + UO Yellow. Don't use tints/opacities of these; white/black opacity is OK.
-$uo-green:    #007030;
-$uo-yellow:   #FEE11A;
-$evergreen:   #004D30;   // secondary, dark green
-$duck-bill:   #F5A604;   // secondary, accent
-$obsidian:    #000000;   // body text
-$night:       #3D4546;   // muted text
-$dawn:        #E6E6E6;   // rules and borders
-$lichen:      #E8F1D9;   // light green panels
-$sunrise:     #FFF7C6;   // light yellow panels
+// ---------------------------------------------------------------------------
+// Logo: University of Oregon colors only (UO Green #007030, UO Yellow #FEE11A).
+// These live in images/logo.svg and images/favicon.svg, not in the site palette.
+//
+// Site palette: a two-color complementary scheme built around the logo.
+//   Indigo (hue ~234deg) is the complement of UO Yellow (hue ~54deg).
+//   Plum   (hue ~326deg) is the complement of UO Green  (hue ~146deg).
+// Each logo color sits opposite a site color on the color wheel, so the
+// green-and-yellow mark stands out against the indigo-and-plum site.
+// Everything else is a tint or shade of these two, plus neutrals.
+// ---------------------------------------------------------------------------
+$indigo:       #232C6E;
+$indigo-deep:  #161C4A;
+$indigo-tint:  #EEF0F9;
+$plum:         #9E2A68;
+$plum-light:   #E58BBB;   // plum for use on dark indigo backgrounds
+$plum-tint:    #FBEFF5;
 
-// Names used by the rest of the stylesheet
-$navy:        $evergreen;
-$navy-deep:   $evergreen;
-$amber:       $uo-yellow;
-$amber-dark:  $uo-green;   // yellow text fails contrast on white, so text accents are green
-$signal:      $duck-bill;
-$ink:         $obsidian;
-$muted:       $night;
-$paper:       $lichen;
-$line:        $dawn;
+$ink:          #1B1D2A;
+$muted:        #555A6E;
+$line:         #E3E5EE;
 
 $font-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -29,17 +28,17 @@ $font-family-sans-serif: $font-sans;
 $font-size-base: 16px;
 $line-height-base: 1.6;
 $text-color: $ink;
-$link-color: $uo-green;
-$link-hover-color: $evergreen;
+$link-color: $indigo;
+$link-hover-color: $plum;
 $headings-font-family: $font-serif;
 $headings-font-weight: 700;
-$headings-color: $navy;
+$headings-color: $indigo;
 $navbar-height: 64px;
-$navbar-default-bg: $navy;
+$navbar-default-bg: $indigo-deep;
 $navbar-default-border: transparent;
 $navbar-default-link-color: rgba(255,255,255,.82);
 $navbar-default-link-hover-color: #fff;
-$navbar-default-link-active-color: $amber;
+$navbar-default-link-active-color: #fff;
 $navbar-default-link-active-bg: transparent;
 $navbar-default-brand-color: #fff;
 $navbar-default-brand-hover-color: #fff;
