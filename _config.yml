@@ -16,15 +16,15 @@ baseurl: "/beacon-research-lab"
 # Lab details shown in the footer and on the Contact page
 lab:
   pi_name: "Mark Hammond, MPH, PhD"
-  department: "[Department Name]"
-  department_url: "#"
-  institution: "[University / Institution Name]"
-  institution_url: "#"
+  department: "College of Education"
+  department_url: "https://education.uoregon.edu"
+  institution: "University of Oregon"
+  institution_url: "https://www.uoregon.edu"
   address:
     - "[Building, Room]"
     - "[Street Address]"
-    - "[City, State/Region, Postcode]"
-    - "[Country]"
+    - "Eugene, Oregon [ZIP]"
+    - "United States"
   map_url: "#"
 
 include:

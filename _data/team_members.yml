@@ -2,7 +2,7 @@
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
 - name: "Mark Hammond, MPH, PhD"
   group: Principal Investigator
-  role: "[Position], [Organization]"
+  role: "Assistant Research Professor, College of Education, University of Oregon"
   photo: placeholder.svg
   bio: "[Short biography: current position, background, research interests, notable awards.]"
   email: "[pi-email@your-university.edu]"

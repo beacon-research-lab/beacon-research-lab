@@ -7,9 +7,9 @@ lead: "Funded projects and the organizations that support our work."
 
 We are grateful to the following organizations for supporting our research:
 
-- [Funding agency 1](#)
-- [Funding agency 2](#)
-- [Internal university grant or center](#)
+- [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov)
+- [Centers for Disease Control and Prevention, National Center for Injury Prevention and Control](https://www.cdc.gov/injury/)
+- [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov)
 
 {% assign ongoing = site.data.projects | where: "ongoing", 1 %}
 {% assign past = site.data.projects | where: "ongoing", 0 %}

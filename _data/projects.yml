@@ -1,8 +1,24 @@
 # ongoing: 1 for current projects, 0 for past ones
-- title: "[Project Title]"
-  period: "[2025–2028]"
-  funder: "[Funding Agency, Grant Program]"
-  lead: "[PI Name]"
-  members: "[Names]"
+- title: "Linking Organization and Workforce Capacity in Oregon Schools to Youth Suicide Outcomes"
+  period: "[Start–End years]"
+  funder: "National Institute of Mental Health (NIMH), Grant 1R01MH144638-01"
+  lead: "Sunny Bai and Mark Hammond (PIs)"
+  members:
   ongoing: 1
-  summary: "[Popular-science summary of the project's goals.]"
+  summary: "Using existing Oregon state administrative and epidemiological data, this project first describes how ready schools' organizations and professionals are to deliver evidence-based suicide interventions, such as the number of trained professionals. It then tests whether that capacity is linked to lower rates of suicidal ideation and attempts, and of urgent and emergency care use, among Oregon 6th, 8th and 11th graders. ([Project page](https://psiaccesscenter.uoregon.edu/pilot-projects/))"
+
+- title: "Oregon Comprehensive Suicide Prevention"
+  period: "2022–2027"
+  funder: "Centers for Disease Control and Prevention, National Center for Injury Prevention and Control (Comprehensive Suicide Prevention, CDC-RFA-CE22-2204), Grant NU50CE002599"
+  lead: "[Lab's role, e.g. evaluation partner to the Oregon Health Authority]"
+  members:
+  ongoing: 1
+  summary: "[One- or two-sentence summary of the lab's work on this award.]"
+
+- title: "[Project title]"
+  period: "[Start–End years]"
+  funder: "Substance Abuse and Mental Health Services Administration (SAMHSA), Grant H79SM086285 (UO award 13607024)"
+  lead: "[Lab's role]"
+  members:
+  ongoing: 1
+  summary: "[One- or two-sentence summary of the lab's work on this award.]"
