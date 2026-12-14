@@ -1,6 +1,6 @@
 # Beacon Research Lab website
 
-Live site: https://ma-ham.github.io/beacon-lab/
+Live site: https://ma-ham.github.io/beacon-research-lab/
 
 A [Jekyll](https://jekyllrb.com) site for the Beacon Research Lab, following the lab-website template described at
 [uslc-lab.github.io/aboutwebsite.html](https://uslc-lab.github.io/aboutwebsite.html) (itself adapted from [Allan Lab](https://www.allanlab.org)).
@@ -35,7 +35,7 @@ Placeholders are written in `[square brackets]`. Search the repo for `[` to find
 ```bash
 bundle install
 bundle exec jekyll serve
-# open http://localhost:4000/beacon-lab/
+# open http://localhost:4000/beacon-research-lab/
 ```
 
 ## Custom domain
