@@ -18,7 +18,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # This repo uses SHA-256 object IDs, which actions/checkout doesn't support yet,
+      # so clone with plain git (it detects the hash format automatically).
+      - name: Check out repository
+        run: |
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
