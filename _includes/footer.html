@@ -12,16 +12,17 @@
       <div class="col-sm-3">
         <h5>Explore</h5>
         <ul class="list-unstyled">
-          <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
-          <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
-          <li><a href="{{ '/openings/' | relative_url }}">Join us</a></li>
+          <li><a href="{{ '/research/' | relative_url }}">{% include icon.html name="telescope" %}Research</a></li>
+          <li><a href="{{ '/publications/' | relative_url }}">{% include icon.html name="book" %}Publications</a></li>
+          <li><a href="{{ '/openings/' | relative_url }}">{% include icon.html name="people" %}Join us</a></li>
+          <li><a href="{{ site.repository_url }}">{% include icon.html name="mark-github" %}Source on GitHub</a></li>
         </ul>
       </div>
       <div class="col-sm-4">
         <h5>Contact</h5>
         <address>
-          {% for line in site.lab.address %}{{ line }}<br>{% endfor %}
-          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          {% include icon.html name="location" %}          {% for line in site.lab.address %}{{ line }}<br>{% endfor %}
+          <a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}{{ site.email }}</a>
           {% if site.lab.map_url != "#" %}<br><a href="{{ site.lab.map_url }}">Map &amp; directions</a>{% endif %}
         </address>
       </div>

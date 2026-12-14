@@ -23,10 +23,10 @@ lead: "The people behind the Beacon Research Lab."
 <p class="member-role">{{ member.role }}</p>
 {% if member.bio %}<p class="member-bio">{{ member.bio }}</p>{% endif %}
 <p class="member-links">
-{% if member.email %}<a href="mailto:{{ member.email }}">Email</a>{% endif %}
-{% if member.website %}<a href="{{ member.website }}">Website</a>{% endif %}
-{% if member.scholar %}<a href="{{ member.scholar }}">Google Scholar</a>{% endif %}
-{% if member.orcid %}<a href="https://orcid.org/{{ member.orcid }}">ORCID</a>{% endif %}
+{% if member.email %}<a href="mailto:{{ member.email }}">{% include icon.html name="mail" %}Email</a>{% endif %}
+{% if member.website %}<a href="{{ member.website }}">{% include icon.html name="globe" %}Website</a>{% endif %}
+{% if member.scholar %}<a href="{{ member.scholar }}">{% include icon.html name="mortar-board" %}Scholar</a>{% endif %}
+{% if member.orcid %}<a href="https://orcid.org/{{ member.orcid }}">{% include icon.html name="link-external" %}ORCID</a>{% endif %}
 </p>
 </div>
 </div>

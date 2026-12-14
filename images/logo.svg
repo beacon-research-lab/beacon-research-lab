@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Beacon Research Lab">
-  <g fill="#f5b041">
-    <path d="M32 14 L6 6 L6 14 Z" opacity=".55"/>
-    <path d="M32 14 L58 6 L58 14 Z" opacity=".55"/>
-  </g>
-  <circle cx="32" cy="14" r="6" fill="#f5b041"/>
-  <path d="M25 22 H39 L42 56 H22 Z" fill="#ffffff"/>
-  <path d="M24.2 31 H39.8 L40.5 38 H23.5 Z M23 45 H41 L41.6 51 H22.4 Z" fill="#e0533d"/>
-  <rect x="18" y="56" width="28" height="4" rx="2" fill="#ffffff"/>
-  <rect x="24" y="19" width="16" height="4" rx="1" fill="#ffffff"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Beacon Research Lab"><g fill="none" stroke="#FEE11A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 5.25 12 2.75l3.5 2.5"/><rect x="9.25" y="5.25" width="5.5" height="3.75" rx="1"/><path d="M9.75 9 8.25 20.25h7.5L14.25 9"/><path d="M8.95 14.5h6.1"/><path d="M11 20.25v-2.5a1 1 0 0 1 2 0v2.5"/><path d="M4.75 20.25h14.5"/><path d="M6.75 6 3.25 4.75M6.75 8.25l-3.5 1.25M17.25 6l3.5-1.25M17.25 8.25l3.5 1.25"/></g></svg>

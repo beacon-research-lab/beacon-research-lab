@@ -6,6 +6,7 @@ tagline: "[One-line lab tagline, e.g. Illuminating questions that matter]"
 description: >
   Website of the Beacon Research Lab.
 email: "[lab-email@your-university.edu]"
+repository_url: "https://github.com/ma-ham/beacon-lab"
 
 # The site lives at https://ma-ham.github.io/beacon-lab/
 # If you move it to a custom domain, set url to the domain and baseurl to "".

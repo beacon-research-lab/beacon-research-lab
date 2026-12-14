@@ -1,13 +1,25 @@
-// Beacon palette: change these to rebrand the site
-$navy:        #0f2a44;
-$navy-deep:   #0a1e31;
-$amber:       #f5b041;
-$amber-dark:  #c98712;
-$signal:      #e0533d;
-$ink:         #1d2733;
-$muted:       #5b6b7c;
-$paper:       #f6f8fb;
-$line:        #e2e8f0;
+// University of Oregon web palette (communications.uoregon.edu/web-colors)
+// Primary: UO Green + UO Yellow. Don't use tints/opacities of these; white/black opacity is OK.
+$uo-green:    #007030;
+$uo-yellow:   #FEE11A;
+$evergreen:   #004D30;   // secondary, dark green
+$duck-bill:   #F5A604;   // secondary, accent
+$obsidian:    #000000;   // body text
+$night:       #3D4546;   // muted text
+$dawn:        #E6E6E6;   // rules and borders
+$lichen:      #E8F1D9;   // light green panels
+$sunrise:     #FFF7C6;   // light yellow panels
+
+// Names used by the rest of the stylesheet
+$navy:        $evergreen;
+$navy-deep:   $evergreen;
+$amber:       $uo-yellow;
+$amber-dark:  $uo-green;   // yellow text fails contrast on white, so text accents are green
+$signal:      $duck-bill;
+$ink:         $obsidian;
+$muted:       $night;
+$paper:       $lichen;
+$line:        $dawn;
 
 $font-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -17,8 +29,8 @@ $font-family-sans-serif: $font-sans;
 $font-size-base: 16px;
 $line-height-base: 1.6;
 $text-color: $ink;
-$link-color: #1f6fb2;
-$link-hover-color: $amber-dark;
+$link-color: $uo-green;
+$link-hover-color: $evergreen;
 $headings-font-family: $font-serif;
 $headings-font-weight: 700;
 $headings-color: $navy;

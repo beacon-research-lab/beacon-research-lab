@@ -15,7 +15,7 @@ lead: "Get in touch with the Beacon Research Lab."
 
 ## Email
 
-[{{ site.email }}](mailto:{{ site.email }})
+<a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}{{ site.email }}</a>
 
 </div>
 <div class="col-sm-6" markdown="1">
