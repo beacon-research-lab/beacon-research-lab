@@ -31,7 +31,7 @@ jobs:
       - name: Check team data
         run: |
           ruby -ryaml -e '
-            allowed = ["Principal Investigator", "Staff", "Students", "Collaborators"]
+            allowed = ["Principal Investigator", "Staff", "Research Assistants", "Collaborators"]
             bad = YAML.load_file("_data/team_members.yml").each_with_index.flat_map do |m, i|
               errs = []
               errs << "entry #{i+1} is not a person (check indentation)" unless m.is_a?(Hash) && m["name"]

@@ -33,10 +33,11 @@ school_building:
   profile: "https://unsplash.com/@rstar50"
   page: "https://unsplash.com/photos/a-school-building-with-a-clock-tower-in-front-of-it-G0SeK7QDSQg"
 
-classroom_board:
-  src: "https://images.unsplash.com/photo-1727109369808-fbab005cca4b"
-  alt: "An empty classroom with wooden desks and tall windows."
-  title: "Empty classroom with desks and a chalkboard"
-  photographer: "C Cai"
-  profile: "https://unsplash.com/@asabasai"
-  page: "https://unsplash.com/photos/an-empty-classroom-with-desks-and-a-chalkboard-nkgAw4SFsWM"
+oregon_treeline:
+  src: "https://images.unsplash.com/photo-1736632451798-a33d7debe3c2"
+  alt: "Sunlit evergreen treeline on an Oregon hillside under a clear blue sky."
+  title: "Oregon treeline"
+  photographer: "Mandy Bourke"
+  profile: "https://unsplash.com/@myshegotripped"
+  page: "https://unsplash.com/photos/a-group-of-trees-that-are-next-to-each-other-G4HQZReF5lM"
+  position: "50% 30%"

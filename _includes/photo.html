@@ -9,4 +9,4 @@ Usage: {% include photo.html key="oregon_coast" class="..." sizes="100vw" eager=
      sizes="{{ include.sizes | default: '100vw' }}"
      alt="{% unless include.decorative %}{{ p.alt }}{% endunless %}"
      {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"
-     width="1600" height="1067">
+     {% if p.position %}style="object-position: {{ p.position }}" {% endif %}width="1600" height="1067">

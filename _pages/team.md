@@ -10,7 +10,7 @@ banner_photo: school_building
   We are looking for new group members. <a href="{{ '/openings/' | relative_url }}">See openings &rarr;</a>
 </div>
 
-{% assign groups = "Principal Investigator,Staff,Students,Collaborators" | split: "," %}
+{% assign groups = "Principal Investigator,Staff,Research Assistants,Collaborators" | split: "," %}
 {% for group in groups %}
 {% assign people = site.data.team_members | where: "group", group %}
 {% if people.size > 0 %}

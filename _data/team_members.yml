@@ -1,4 +1,4 @@
-# group must be one of: Principal Investigator, Staff, Students, Collaborators
+# group must be one of: Principal Investigator, Staff, Research Assistants, Collaborators
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
 - name: "Mark Hammond, PhD, MPH"
   group: Principal Investigator
@@ -27,7 +27,7 @@
   website:
 
 - name: "[PhD Student Name]"
-  group: Students
+  group: Research Assistants
   role: "PhD Student (since [Year])"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -35,7 +35,7 @@
   website:
 
 - name: "[PhD Student Name]"
-  group: Students
+  group: Research Assistants
   role: "PhD Student (since [Year])"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -43,7 +43,7 @@
   website:
 
 - name: "[Student Name]"
-  group: Students
+  group: Research Assistants
   role: "Undergraduate Research Assistant"
   photo: placeholder.svg
   bio:

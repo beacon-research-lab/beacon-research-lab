@@ -2,19 +2,21 @@
 // Logo: University of Oregon colors only (UO Green #007030, UO Yellow #FEE11A).
 // These live in images/logo.svg and images/favicon.svg, not in the site palette.
 //
-// Site palette: two light shades of orange, with warm neutrals.
-//   Apricot (very light) for the page chrome and cards.
-//   Peach   (light)      for the hero, banners, footer and highlights.
-// Text is a warm charcoal. Links use a deeper orange ("ember") only because
-// the light shades are too pale to read as text.
+// Site palette: pastel red-violet and pastel red, with cool plum neutrals.
+//   Blush (very light red-violet) for the page chrome and cards.
+//   Rose  (pastel red)            for the hero, banners and highlights.
+// Text is a plum charcoal. Links use a deep red-violet ("plum") because the
+// pastels are too pale to read as text. Contrast (WCAG 2.x):
+//   plum  on white 8.2, on blush 7.4, on rose 5.9
+//   muted on white 7.0, on blush 6.3, on rose 5.1
 // ---------------------------------------------------------------------------
-$apricot:      #FFF4E8;
-$peach:        #FFDDBF;
-$ember:        #A9500F;   // text-only orange for links and small labels (WCAG AA on both shades)
+$blush:        #FBF0F5;
+$rose:         #F6D3D1;
+$plum:         #8C2563;   // text-only red-violet for links and small labels
 
-$ink:          #2A211C;
-$muted:        #6B5D54;
-$line:         #F0DDCB;
+$ink:          #2A1E25;
+$muted:        #66545E;
+$line:         #EDD8E2;
 
 $font-sans:  "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-serif: $font-sans;   // headings also use Mona Sans (set wider below)
@@ -24,21 +26,21 @@ $font-family-sans-serif: $font-sans;
 $font-size-base: 16px;
 $line-height-base: 1.6;
 $text-color: $ink;
-$link-color: $ember;
+$link-color: $plum;
 $link-hover-color: $ink;
 $headings-font-family: $font-serif;
 $headings-font-weight: 650;
 $headings-color: $ink;
 $navbar-height: 64px;
-$navbar-default-bg: $apricot;
+$navbar-default-bg: $blush;
 $navbar-default-border: $line;
 $navbar-default-link-color: $ink;
-$navbar-default-link-hover-color: $ember;
+$navbar-default-link-hover-color: $plum;
 $navbar-default-link-active-color: $ink;
 $navbar-default-link-active-bg: transparent;
 $navbar-default-brand-color: $ink;
 $navbar-default-brand-hover-color: $ink;
 $navbar-default-toggle-border-color: $line;
 $navbar-default-toggle-icon-bar-bg: $ink;
-$navbar-default-toggle-hover-bg: $peach;
+$navbar-default-toggle-hover-bg: $rose;
 $icon-font-path: "../fonts/";
