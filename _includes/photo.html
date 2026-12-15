@@ -1,0 +1,12 @@
+{%- comment -%}
+Usage: {% include photo.html key="mountain_town" class="..." sizes="100vw" eager=true decorative=false %}
+{%- endcomment -%}
+{%- assign p = site.data.photos[include.key] -%}
+{%- assign q = "?auto=format&fit=crop&q=70&w=" -%}
+<img class="{{ include.class }}"
+     src="{{ p.src }}{{ q }}1600"
+     srcset="{{ p.src }}{{ q }}640 640w, {{ p.src }}{{ q }}1000 1000w, {{ p.src }}{{ q }}1600 1600w, {{ p.src }}{{ q }}2400 2400w"
+     sizes="{{ include.sizes | default: '100vw' }}"
+     alt="{% unless include.decorative %}{{ p.alt }}{% endunless %}"
+     {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"
+     width="1600" height="1067">

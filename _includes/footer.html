@@ -27,6 +27,9 @@
         </address>
       </div>
     </div>
+    <p class="photo-credits">Photos:
+      {% for item in site.data.photos %}{% assign ph = item[1] %}<a href="{{ ph.page }}">{{ ph.title }}</a> by <a href="{{ ph.profile }}">{{ ph.photographer }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %},
+      on <a href="https://unsplash.com/license">Unsplash</a>. Site photos show places, not people.</p>
   </div>
 </footer>
 

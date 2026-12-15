@@ -1,30 +1,21 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-8">
-        <p class="overline">{{ site.title }} &nbsp;/&nbsp; {{ site.lab.institution }}</p>
-        <h1 class="display">{{ site.headline }}</h1>
-        <p class="hero-tagline">{{ site.tagline }}</p>
-        <p class="hero-actions">
-          <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}">Explore our work</a>
-          <a class="btn btn-link-arrow" href="{{ '/contact/' | relative_url }}">Partner with us <span aria-hidden="true">&rarr;</span></a>
-        </p>
-      </div>
-      <div class="col-md-4 hidden-xs hidden-sm">
-        <aside class="hero-panel">
-          <p class="overline">Focus areas</p>
-          <ol class="focus-list">
-          {% for theme in site.data.research_themes %}
-            <li><a href="{{ '/research/' | relative_url }}#{{ theme.key }}"><span class="focus-num">{{ theme.number }}</span>{{ theme.title }}</a></li>
-          {% endfor %}
-          </ol>
-        </aside>
-      </div>
+<section class="hero hero-photo" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <div class="hero-inner">
+      <p class="overline">{{ site.title }} &nbsp;/&nbsp; {{ site.lab.institution }}</p>
+      <h1 class="display" id="hero-title">{{ site.headline }}</h1>
+      <p class="hero-tagline">{{ site.tagline }}</p>
+      <p class="hero-actions">
+        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}">Explore our work</a>
+        <a class="btn btn-outline" href="{{ '/contact/' | relative_url }}">Partner with us</a>
+      </p>
     </div>
   </div>
+  <figure class="hero-media">
+    {% include photo.html key="mountain_town" class="cover" sizes="(min-width: 992px) 58vw, 100vw" eager=true %}
+  </figure>
 </section>
 
 <section class="funder-strip">
@@ -39,35 +30,57 @@ layout: default
   </div>
 </section>
 
-<section class="band">
+<section class="band" aria-labelledby="focus-title">
   <div class="container">
-    <div class="section-head">
-      <p class="overline">Current work</p>
-      <h2>Active projects</h2>
-      <a class="section-link" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
+    <div class="intro-head">
+      <div>
+        <p class="overline">What we do</p>
+        <h2 id="focus-title">Research built for the decisions schools and communities face.</h2>
+      </div>
+      <p>We partner with schools, health systems and state agencies to study what keeps young people safe, and turn findings into tools people can use.</p>
     </div>
-    <div class="work-grid">
-    {% assign ongoing = site.data.projects | where: "ongoing", 1 %}
-    {% for project in ongoing limit: 4 %}
-      <a class="work-card" href="{{ '/projects/' | relative_url }}#project-{{ forloop.index }}">
-        <span class="work-kicker">{{ project.kicker }}</span>
-        <h3>{{ project.title }}</h3>
-        <span class="work-meta">{{ project.period }}</span>
-      </a>
+    <div class="focus-cards">
+    {% assign icons = "telescope,beaker,location" | split: "," %}
+    {% for theme in site.data.research_themes limit: 3 %}
+      <article class="focus-card">
+        {% assign icon_name = icons[forloop.index0] %}{% include icon.html name=icon_name %}
+        <h3>{{ theme.title }}</h3>
+        <p>{{ theme.summary }}</p>
+        <a class="text-link" href="{{ '/research/' | relative_url }}#{{ theme.key }}">Learn more<span class="sr-only"> about {{ theme.title | downcase }}</span> <span aria-hidden="true">&rarr;</span></a>
+      </article>
     {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="band band-tint">
+{% assign featured = site.data.projects[1] %}
+<section class="band band-tint" aria-labelledby="featured-title">
   <div class="container">
-    <div class="row">
-      <div class="col-md-7 home-content">
-        {{ content }}
+    <p class="overline">Featured project</p>
+    <article class="feature">
+      <figure class="feature-media">
+        {% include photo.html key="classroom_sun" class="cover" sizes="(min-width: 992px) 640px, 100vw" %}
+      </figure>
+      <div class="feature-body">
+        <span class="status-pill">Ongoing &middot; {{ featured.kicker }}</span>
+        <h2 id="featured-title">{{ featured.title }}</h2>
+        <dl class="project-facts">
+          <dt>Leads</dt><dd>{{ featured.lead }}</dd>
+          <dt>Period</dt><dd>{{ featured.period }}</dd>
+        </dl>
+        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}#project-2">Read about the project</a>
       </div>
-      <div class="col-md-4 col-md-offset-1">
-        {% include news.html limit=4 %}
-      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="who-title">
+  <div class="container who">
+    <figure class="who-media">
+      {% include photo.html key="school_building" class="cover" sizes="(min-width: 992px) 560px, 100vw" %}
+    </figure>
+    <div class="home-content">
+      {{ content }}
     </div>
   </div>
 </section>
@@ -84,5 +97,23 @@ layout: default
         <a class="btn btn-link-arrow" href="{{ '/openings/' | relative_url }}">Careers <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="news-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="overline">News</p>
+      <h2 id="news-title">Latest from the lab</h2>
+      <a class="section-link" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
+    </div>
+    <ul class="news-cards">
+    {% for article in site.data.news limit: 3 %}
+      <li class="news-tile">
+        <span class="news-date">{{ article.date }}</span>
+        <div class="news-body">{{ article.headline | markdownify }}</div>
+      </li>
+    {% endfor %}
+    </ul>
   </div>
 </section>

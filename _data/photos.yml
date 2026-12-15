@@ -1,0 +1,34 @@
+# Site photography. All photos are free under the Unsplash License (https://unsplash.com/license)
+# and show places only, with no people (see the lab's rights and consent guidelines).
+# src is the Unsplash image address without size settings; the site requests the size it needs.
+mountain_town:
+  src: "https://images.unsplash.com/photo-1762111223146-364e3db53813"
+  alt: "A small town in a valley beneath clouded mountains."
+  title: "Mountain landscape and small town"
+  photographer: "Meina Yin"
+  profile: "https://unsplash.com/@meinayin"
+  page: "https://unsplash.com/photos/mountain-landscape-with-clouds-and-a-small-town-TnimQHxTX7A"
+
+classroom_sun:
+  src: "https://images.unsplash.com/photo-1763098844157-d0fffcc966a1"
+  alt: "Afternoon sunlight falls across rows of empty classroom desks."
+  title: "Sunlight streams into an empty classroom with desks"
+  photographer: "Jun Ren"
+  profile: "https://unsplash.com/@renjunn"
+  page: "https://unsplash.com/photos/sunlight-streams-into-an-empty-classroom-with-desks-RTFX0TQHXko"
+
+school_building:
+  src: "https://images.unsplash.com/photo-1729799959058-bda08177a84c"
+  alt: "A historic brick school building with a clock tower."
+  title: "Historic brick school building"
+  photographer: "Roger Starnes Sr"
+  profile: "https://unsplash.com/@rstar50"
+  page: "https://unsplash.com/photos/a-school-building-with-a-clock-tower-in-front-of-it-G0SeK7QDSQg"
+
+classroom_board:
+  src: "https://images.unsplash.com/photo-1727109369808-fbab005cca4b"
+  alt: "An empty classroom with desks facing a chalkboard."
+  title: "Empty classroom with desks and a chalkboard"
+  photographer: "C Cai"
+  profile: "https://unsplash.com/@asabasai"
+  page: "https://unsplash.com/photos/an-empty-classroom-with-desks-and-a-chalkboard-nkgAw4SFsWM"

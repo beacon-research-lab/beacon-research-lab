@@ -8,6 +8,11 @@ layout: default
     {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
   </div>
 </header>
+{% if page.banner_photo %}
+<figure class="banner-strip">
+  {% include photo.html key=page.banner_photo class="cover" sizes="100vw" eager=true %}
+</figure>
+{% endif %}
 <div class="container page-body">
   {{ content }}
 </div>

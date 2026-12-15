@@ -7,7 +7,7 @@ excerpt: "Beacon Research Lab conducts applied research on youth suicide prevent
 
 <p class="overline">Who we are</p>
 
-## Research built for decisions
+## An applied research team at the University of Oregon {#who-title}
 
 The Beacon Research Lab, based in the [{{ site.lab.department }}]({{ site.lab.department_url }}) at the [{{ site.lab.institution }}]({{ site.lab.institution_url }}), conducts applied research on youth suicide prevention, school mental health and rural health systems. We work alongside state agencies, schools and community partners, linking large administrative datasets to real-world outcomes so that policy and practice rest on sound evidence.
 

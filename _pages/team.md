@@ -3,6 +3,7 @@ title: Team
 layout: page
 permalink: /team/
 lead: "The people behind the Beacon Research Lab."
+banner_photo: school_building
 ---
 
 <div class="callout">

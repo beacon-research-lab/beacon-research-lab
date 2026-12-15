@@ -3,6 +3,7 @@ title: Research
 layout: page
 permalink: /research/
 lead: "Applied research on the systems that keep young people safe and well."
+banner_photo: classroom_board
 ---
 
 We pair large state administrative and epidemiological datasets with close partnerships in schools, health systems and state agencies. The result is research designed from the start to inform decisions.
