@@ -39,6 +39,9 @@ jobs:
               errs << "#{m["name"]}: bio contains a nested entry (a \"- name:\" line is indented too far)" if m.is_a?(Hash) && m["bio"].is_a?(Array)
               errs
             end
+            File.readlines("_data/team_members.yml").each_with_index do |l, i|
+              bad << "line #{i+1}: \"- name:\" must start at the beginning of the line (no spaces before the dash)" if l =~ /^\s+- name:/
+            end
             abort("Team data problems:\n  " + bad.join("\n  ")) unless bad.empty?
             puts "Team data OK"'
       - id: pages
