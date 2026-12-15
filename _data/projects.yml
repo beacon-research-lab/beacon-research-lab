@@ -1,9 +1,9 @@
 # ongoing: 1 for current projects, 0 for past ones
-- title: "[R01 project title]"
-  period: "[Start–End years]"
+- title: "CAMS-4Teens in School Based Health Centers"
+  period: "2026-2029"
   kicker: "NIMH · R01"
   funder: "National Institute of Mental Health (NIMH), Grant 1R01MH144638-01"
-  lead: "[PI(s)]"
+  lead: "Sunny Bai and Mark Hammond (PIs)"
   members:
   ongoing: 1
   summary: "[One- or two-sentence summary of the project.]"
@@ -21,16 +21,16 @@
   period: "2022–2027"
   kicker: "CDC · Injury Center"
   funder: "Centers for Disease Control and Prevention, National Center for Injury Prevention and Control (Comprehensive Suicide Prevention, CDC-RFA-CE22-2204), Grant NU50CE002599"
-  lead: "[Lab's role, e.g. evaluation partner to the Oregon Health Authority]"
+  lead: "Implementation and evaluation partner"
   members:
   ongoing: 1
   summary: "[One- or two-sentence summary of the lab's work on this award.]"
 
 - title: "Project AWARE (Advancing Wellness and Resiliency in Education)"
-  period: "[Start–End years]"
+  period: "2022-2027"
   kicker: "SAMHSA · Project AWARE"
   funder: "Substance Abuse and Mental Health Services Administration (SAMHSA), Grant H79SM086285 (UO award 13607024)"
-  lead: "[Lab's role]"
+  lead: "Implementation and evaluation partner"
   members:
   ongoing: 1
   summary: "[One- or two-sentence summary of the lab's work on this award.] [SAMHSA's Project AWARE](https://www.samhsa.gov/mental-health/children-and-families/school-health/project-aware) supports school-based youth mental health awareness and connection to services."
@@ -39,7 +39,17 @@
   period: "2026–2027"
   kicker: "CMS · Rural Health Transformation"
   funder: "Catalyst Award, federal Rural Health Transformation Program (RHTP), funded by the Centers for Medicare & Medicaid Services and administered by the Oregon Health Authority"
-  lead: "[Lab's role]"
+  lead: "Implementation and evaluation partner"
   members:
   ongoing: 1
+  summary: "[One- or two-sentence summary of the project.] ([About Oregon's RHTP Catalyst Awards](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx))"
+
+# Past Projects
+- title: "Rapid Engagement"
+  period: "2021–2024"
+  kicker: "OHA"
+  funder: "Oregon Health Authority"
+  lead: "Implementation and evaluation partner"
+  members:
+  ongoing: 0
   summary: "[One- or two-sentence summary of the project.] ([About Oregon's RHTP Catalyst Awards](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx))"

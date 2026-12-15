@@ -2,11 +2,11 @@
 # Site settings: edit these first
 # -----------------------------------------------------------------------------
 title: Beacon Research Lab
-tagline: "Rigorous, applied research that helps schools, health systems and communities keep young people safe and well."
-headline: "Evidence that lights the way to safer schools and healthier communities."
+tagline: "Rigorous, applied research that helps schools, health systems and communities keep people safe and well."
+headline: "Contributing research and evalution for creating safer schools and healthier communities."
 description: >
   Website of the Beacon Research Lab.
-email: "[lab-email@your-university.edu]"
+email: "mhammon5@uoregon.edu"
 repository_url: "https://github.com/ma-ham/beacon-research-lab"
 
 # The site lives at https://ma-ham.github.io/beacon-research-lab/
@@ -22,7 +22,6 @@ lab:
   institution: "University of Oregon"
   institution_url: "https://www.uoregon.edu"
   address:
-    - "[Building, Room]"
     - "[Street Address]"
     - "Eugene, Oregon [ZIP]"
     - "United States"
