@@ -9,7 +9,7 @@ lead: "The people behind the Beacon Research Lab."
   We are looking for new group members. <a href="{{ '/openings/' | relative_url }}">See openings &rarr;</a>
 </div>
 
-{% assign groups = "Principal Investigator,Staff and Postdocs,PhD Students,Students" | split: "," %}
+{% assign groups = "Principal Investigator,Staff,Students,Collaborators" | split: "," %}
 {% for group in groups %}
 {% assign people = site.data.team_members | where: "group", group %}
 {% if people.size > 0 %}
