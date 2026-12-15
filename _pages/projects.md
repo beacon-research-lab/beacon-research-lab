@@ -3,7 +3,7 @@ title: Projects & Funding
 layout: page
 permalink: /projects/
 lead: "Funded projects and the organizations that support our work."
-banner_photo: mountain_town
+banner_photo: oregon_coast
 ---
 
 ## Funders

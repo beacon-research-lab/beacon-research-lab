@@ -1,17 +1,17 @@
 # Site photography. All photos are free under the Unsplash License (https://unsplash.com/license)
 # and show places only, with no people (see the lab's rights and consent guidelines).
 # src is the Unsplash image address without size settings; the site requests the size it needs.
-mountain_town:
-  src: "https://images.unsplash.com/photo-1762111223146-364e3db53813"
-  alt: "A small town in a valley beneath clouded mountains."
-  title: "Mountain landscape and small town"
-  photographer: "Meina Yin"
-  profile: "https://unsplash.com/@meinayin"
-  page: "https://unsplash.com/photos/mountain-landscape-with-clouds-and-a-small-town-TnimQHxTX7A"
+oregon_coast:
+  src: "https://images.unsplash.com/photo-1775547754264-8c7f455d1b85"
+  alt: "Haystack Rock at Cannon Beach, Oregon, at sunset."
+  title: "Haystack Rock at Cannon Beach"
+  photographer: "Tim Mossholder"
+  profile: "https://unsplash.com/@timmossholder"
+  page: "https://unsplash.com/photos/haystack-rock-at-cannon-beach-T5miyV835tI"
 
 classroom_sun:
   src: "https://images.unsplash.com/photo-1763098844157-d0fffcc966a1"
-  alt: "Afternoon sunlight falls across rows of empty classroom desks."
+  alt: "Late-afternoon sun lights an empty classroom with desks and a chalkboard."
   title: "Sunlight streams into an empty classroom with desks"
   photographer: "Jun Ren"
   profile: "https://unsplash.com/@renjunn"
@@ -19,15 +19,15 @@ classroom_sun:
 
 school_building:
   src: "https://images.unsplash.com/photo-1729799959058-bda08177a84c"
-  alt: "A historic brick school building with a clock tower."
-  title: "Historic brick school building"
+  alt: "A brick schoolhouse with a small cupola, surrounded by autumn trees."
+  title: "Brick school building"
   photographer: "Roger Starnes Sr"
   profile: "https://unsplash.com/@rstar50"
   page: "https://unsplash.com/photos/a-school-building-with-a-clock-tower-in-front-of-it-G0SeK7QDSQg"
 
 classroom_board:
   src: "https://images.unsplash.com/photo-1727109369808-fbab005cca4b"
-  alt: "An empty classroom with desks facing a chalkboard."
+  alt: "An empty classroom with wooden desks and tall windows."
   title: "Empty classroom with desks and a chalkboard"
   photographer: "C Cai"
   profile: "https://unsplash.com/@asabasai"

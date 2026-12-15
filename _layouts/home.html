@@ -14,7 +14,7 @@ layout: default
     </div>
   </div>
   <figure class="hero-media">
-    {% include photo.html key="mountain_town" class="cover" sizes="(min-width: 992px) 58vw, 100vw" eager=true %}
+    <img class="cover hero-map" src="{{ '/images/oregon-map.svg' | relative_url }}" alt="Map of Oregon with Eugene, home of the lab, marked." width="1200" height="900" fetchpriority="high">
   </figure>
 </section>
 
@@ -53,7 +53,7 @@ layout: default
   </div>
 </section>
 
-{% assign featured = site.data.projects[1] %}
+{% assign featured = site.data.projects[0] %}
 <section class="band band-tint" aria-labelledby="featured-title">
   <div class="container">
     <p class="overline">Featured project</p>
@@ -68,7 +68,7 @@ layout: default
           <dt>Leads</dt><dd>{{ featured.lead }}</dd>
           <dt>Period</dt><dd>{{ featured.period }}</dd>
         </dl>
-        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}#project-2">Read about the project</a>
+        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}#project-1">Read about the project</a>
       </div>
     </article>
   </div>
