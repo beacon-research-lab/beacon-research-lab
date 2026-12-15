@@ -28,6 +28,19 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - name: Check team data
+        run: |
+          ruby -ryaml -e '
+            allowed = ["Principal Investigator", "Staff", "Students", "Collaborators"]
+            bad = YAML.load_file("_data/team_members.yml").each_with_index.flat_map do |m, i|
+              errs = []
+              errs << "entry #{i+1} is not a person (check indentation)" unless m.is_a?(Hash) && m["name"]
+              errs << "#{m["name"]}: group must be one of #{allowed.join(", ")}" if m.is_a?(Hash) && !allowed.include?(m["group"])
+              errs << "#{m["name"]}: bio contains a nested entry (a \"- name:\" line is indented too far)" if m.is_a?(Hash) && m["bio"].is_a?(Array)
+              errs
+            end
+            abort("Team data problems:\n  " + bad.join("\n  ")) unless bad.empty?
+            puts "Team data OK"'
       - id: pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll

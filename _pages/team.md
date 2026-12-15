@@ -20,7 +20,7 @@ lead: "The people behind the Beacon Research Lab."
 <img src="{{ '/images/team/' | append: member.photo | relative_url }}" alt="Photo of {{ member.name }}" class="member-photo">
 <div>
 <h3>{{ member.name }}</h3>
-<p class="member-role">{{ member.role }}</p>
+<p class="member-role">{{ member.role | default: member.title }}</p>
 {% if member.bio %}<p class="member-bio">{{ member.bio }}</p>{% endif %}
 <p class="member-links">
 {% if member.email %}<a href="mailto:{{ member.email }}">{% include icon.html name="mail" %}Email</a>{% endif %}

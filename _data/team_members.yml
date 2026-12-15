@@ -47,26 +47,26 @@
   role: "Undergraduate Research Assistant"
   photo: placeholder.svg
   bio:
-  
-  - name: "Sunny Bai, PhD, MPH"
+
+- name: "Sunny Bai, PhD, MPH"
   group: Collaborators
-  title: "Associate Professor"
+  role: "Associate Professor"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
   email:
   website:
-  
-  - name: "Kurt Michael, PhD"
+
+- name: "Kurt Michael, PhD"
   group: Collaborators
-  title: "Professor"
+  role: "Professor"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
   email:
   website:
-  
-  - name: "John Seeley, PhD"
+
+- name: "John Seeley, PhD"
   group: Collaborators
-  title: "Professor"
+  role: "Professor"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
   email:
