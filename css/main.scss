@@ -236,4 +236,4 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
 }
 .who::before, .who::after { display: none; }
 .band-tint > .container > .overline { margin-bottom: 20px; }
-.hero-media img.hero-map { object-fit: contain; }
+.hero-media img.hero-image { object-position: 50% 40%; }

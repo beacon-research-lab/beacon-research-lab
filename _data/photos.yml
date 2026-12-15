@@ -1,6 +1,14 @@
 # Site photography. All photos are free under the Unsplash License (https://unsplash.com/license)
 # and show places only, with no people (see the lab's rights and consent guidelines).
 # src is the Unsplash image address without size settings; the site requests the size it needs.
+yaquina_head:
+  src: "https://images.unsplash.com/photo-1672136770808-05ddf9641e33"
+  alt: "Yaquina Head Lighthouse in Newport, Oregon, against a dusk sky with pink clouds."
+  title: "Yaquina Head Lighthouse"
+  photographer: "Scott Hill"
+  profile: "https://unsplash.com/@scotthill"
+  page: "https://unsplash.com/photos/a-white-and-black-light-house-on-top-of-a-hill-Ug_3NFJ1Lh4"
+
 oregon_coast:
   src: "https://images.unsplash.com/photo-1775547754264-8c7f455d1b85"
   alt: "Haystack Rock at Cannon Beach, Oregon, at sunset."
