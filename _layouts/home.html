@@ -2,32 +2,87 @@
 layout: default
 ---
 <section class="hero">
-  <div class="hero-rays" aria-hidden="true"></div>
   <div class="container">
     <div class="row">
       <div class="col-md-8">
-        <p class="eyebrow">{{ site.lab.department }} &middot; {{ site.lab.institution }}</p>
-        <h1>{{ site.title }}</h1>
+        <p class="overline">{{ site.title }} &nbsp;/&nbsp; {{ site.lab.institution }}</p>
+        <h1 class="display">{{ site.headline }}</h1>
         <p class="hero-tagline">{{ site.tagline }}</p>
         <p class="hero-actions">
-          <a class="btn btn-beacon" href="{{ '/research/' | relative_url }}">Our research</a>
-          <a class="btn btn-ghost" href="{{ '/openings/' | relative_url }}">Join the lab</a>
+          <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}">Explore our work</a>
+          <a class="btn btn-link-arrow" href="{{ '/contact/' | relative_url }}">Partner with us <span aria-hidden="true">&rarr;</span></a>
         </p>
       </div>
-      <div class="col-md-4 hidden-xs hidden-sm text-center">
-        <img src="{{ '/images/logo.svg' | relative_url }}" alt="Beacon Research Lab logo" class="hero-logo">
+      <div class="col-md-4 hidden-xs hidden-sm">
+        <aside class="hero-panel">
+          <p class="overline">Focus areas</p>
+          <ol class="focus-list">
+          {% for theme in site.data.research_themes %}
+            <li><a href="{{ '/research/' | relative_url }}#{{ theme.key }}"><span class="focus-num">{{ theme.number }}</span>{{ theme.title }}</a></li>
+          {% endfor %}
+          </ol>
+        </aside>
       </div>
     </div>
   </div>
 </section>
 
-<div class="container page-body">
-  <div class="row">
-    <div class="col-md-8 home-content">
-      {{ content }}
+<section class="funder-strip">
+  <div class="container">
+    <span class="overline">Supported by</span>
+    <ul>
+      <li>National Institute of Mental Health</li>
+      <li>Centers for Disease Control and Prevention</li>
+      <li>SAMHSA</li>
+      <li>Centers for Medicare &amp; Medicaid Services</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="container">
+    <div class="section-head">
+      <p class="overline">Current work</p>
+      <h2>Active projects</h2>
+      <a class="section-link" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
     </div>
-    <div class="col-md-4">
-      {% include news.html limit=5 %}
+    <div class="work-grid">
+    {% assign ongoing = site.data.projects | where: "ongoing", 1 %}
+    {% for project in ongoing limit: 4 %}
+      <a class="work-card" href="{{ '/projects/' | relative_url }}#project-{{ forloop.index }}">
+        <span class="work-kicker">{{ project.kicker }}</span>
+        <h3>{{ project.title }}</h3>
+        <span class="work-meta">{{ project.period }}</span>
+      </a>
+    {% endfor %}
     </div>
   </div>
-</div>
+</section>
+
+<section class="band band-tint">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-7 home-content">
+        {{ content }}
+      </div>
+      <div class="col-md-4 col-md-offset-1">
+        {% include news.html limit=4 %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8">
+        <p class="overline">Work with us</p>
+        <h2>Partnering with agencies, schools and communities to turn data into action.</h2>
+      </div>
+      <div class="col-md-4 cta-actions">
+        <a class="btn btn-beacon" href="{{ '/contact/' | relative_url }}">Start a conversation</a>
+        <a class="btn btn-link-arrow" href="{{ '/openings/' | relative_url }}">Careers <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>

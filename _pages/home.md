@@ -2,28 +2,15 @@
 title: Home
 layout: home
 permalink: /
-excerpt: "The Beacon Research Lab."
+excerpt: "Beacon Research Lab conducts applied research on youth suicide prevention, school mental health and rural health systems."
 ---
 
-## Our mission
+<p class="overline">Who we are</p>
 
-[Two or three sentences on what the Beacon Research Lab studies and why it matters. For example: *We investigate [core question] so that [who benefits] can [outcome]. Our work brings together [discipline A], [discipline B] and [discipline C].*]
+## Research built for decisions
 
-## What we work on
+The Beacon Research Lab, based in the [{{ site.lab.department }}]({{ site.lab.department_url }}) at the [{{ site.lab.institution }}]({{ site.lab.institution_url }}), conducts applied research on youth suicide prevention, school mental health and rural health systems. We work alongside state agencies, schools and community partners, linking large administrative datasets to real-world outcomes so that policy and practice rest on sound evidence.
 
-<div class="theme-grid" markdown="0">
-{% for theme in site.data.research_themes limit: 3 %}
-<a class="theme-tile" href="{{ '/research/' | relative_url }}#{{ theme.key }}">
-<h3>{{ theme.title }}</h3>
-<p>{{ theme.summary }}</p>
-</a>
-{% endfor %}
-</div>
+Led by [{{ site.lab.pi_name }}]({{ '/team/' | relative_url }}), our team combines public health, education and data science to answer questions that matter to the people making decisions.
 
-## Where we are
-
-We are based in the [{{ site.lab.department }}]({{ site.lab.department_url }}) at [{{ site.lab.institution }}]({{ site.lab.institution_url }}). [A sentence on collaborators, centers or initiatives the lab belongs to.]
-
-<div class="callout">
-<strong>We are recruiting.</strong> We welcome motivated PhD students, postdocs and undergraduate researchers. <a href="{{ '/openings/' | relative_url }}">See current openings &rarr;</a>
-</div>
+[Meet the team &rarr;]({{ '/team/' | relative_url }}){: .text-link}

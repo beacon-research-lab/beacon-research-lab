@@ -1,6 +1,7 @@
 # ongoing: 1 for current projects, 0 for past ones
 - title: "[R01 project title]"
   period: "[Start–End years]"
+  kicker: "NIMH · R01"
   funder: "National Institute of Mental Health (NIMH), Grant 1R01MH144638-01"
   lead: "[PI(s)]"
   members:
@@ -9,6 +10,7 @@
 
 - title: "Linking Organization and Workforce Capacity in Oregon Schools to Youth Suicide Outcomes"
   period: "[Start–End years]"
+  kicker: "ACCESS Center pilot"
   funder: "ACCESS Center pilot project, Prevention Science Institute, University of Oregon"
   lead: "Sunny Bai and Mark Hammond (PIs)"
   members:
@@ -17,6 +19,7 @@
 
 - title: "Oregon Comprehensive Suicide Prevention"
   period: "2022–2027"
+  kicker: "CDC · Injury Center"
   funder: "Centers for Disease Control and Prevention, National Center for Injury Prevention and Control (Comprehensive Suicide Prevention, CDC-RFA-CE22-2204), Grant NU50CE002599"
   lead: "[Lab's role, e.g. evaluation partner to the Oregon Health Authority]"
   members:
@@ -25,6 +28,7 @@
 
 - title: "Project AWARE (Advancing Wellness and Resiliency in Education)"
   period: "[Start–End years]"
+  kicker: "SAMHSA · Project AWARE"
   funder: "Substance Abuse and Mental Health Services Administration (SAMHSA), Grant H79SM086285 (UO award 13607024)"
   lead: "[Lab's role]"
   members:
@@ -33,6 +37,7 @@
 
 - title: "[Catalyst Award project title]"
   period: "2026–2027"
+  kicker: "CMS · Rural Health Transformation"
   funder: "Catalyst Award, federal Rural Health Transformation Program (RHTP), funded by the Centers for Medicare & Medicaid Services and administered by the Oregon Health Authority"
   lead: "[Lab's role]"
   members:

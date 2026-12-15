@@ -1,21 +1,25 @@
 # key is used to link papers: add  tag = {key}  to a BibTeX entry to list it under that theme.
-- key: theme-one
-  title: "[Research Theme 1]"
-  summary: "[One-sentence summary shown on the home page.]"
-  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
-  members: "[Names]"
+# DRAFT copy based on the lab's current grants. Edit freely.
+- key: youth-suicide-prevention
+  number: "01"
+  title: "Youth suicide prevention"
+  summary: "Measuring what works to prevent youth suicide, and for whom, using statewide data."
+  description: "We study how prevention systems reach young people at risk, linking state administrative and epidemiological data to outcomes such as suicidal ideation, attempts and emergency care. Our goal is evidence that state agencies and schools can act on."
+  members: "Mark Hammond"
   image:
 
-- key: theme-two
-  title: "[Research Theme 2]"
-  summary: "[One-sentence summary shown on the home page.]"
-  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
-  members: "[Names]"
+- key: school-mental-health
+  number: "02"
+  title: "School mental health systems"
+  summary: "Building the organizational and workforce capacity schools need to support student wellbeing."
+  description: "We examine how staffing, training and organizational readiness shape the delivery of evidence-based mental health supports in schools, and evaluate statewide initiatives that strengthen them."
+  members: "Mark Hammond"
   image:
 
-- key: theme-three
-  title: "[Research Theme 3]"
-  summary: "[One-sentence summary shown on the home page.]"
-  description: "[A paragraph describing this theme: the problem, why it matters, and the lab's approach.]"
-  members: "[Names]"
+- key: rural-health
+  number: "03"
+  title: "Rural health transformation"
+  summary: "Evaluating investments that expand access to care in rural communities."
+  description: "We partner on efforts to transform rural health systems, providing rigorous evaluation so that new investments translate into better access and outcomes for rural Oregonians."
+  members: "Mark Hammond"
   image:
