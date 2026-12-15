@@ -7,11 +7,11 @@ headline: "Contributing research and evaluation for creating safer schools and h
 description: >
   Website of the Beacon Research Lab.
 email: "mhammon5@uoregon.edu"
-repository_url: "https://github.com/ma-ham/beacon-research-lab"
+repository_url: "https://github.com/beacon-research-lab/beacon-research-lab"
 
-# The site lives at https://ma-ham.github.io/beacon-research-lab/
+# The site lives at https://beacon-research-lab.github.io/beacon-research-lab/
 # To use a custom domain later: add it in Settings > Pages, set url to the domain and baseurl to "".
-url: "https://ma-ham.github.io"
+url: "https://beacon-research-lab.github.io"
 baseurl: "/beacon-research-lab"
 
 # Lab details shown in the footer and on the Contact page
