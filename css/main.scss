@@ -80,6 +80,7 @@ a { text-underline-offset: 3px; }
 .utility-bar .container::before, .utility-bar .container::after, .funder-strip .container::before, .funder-strip .container::after { display: none; }
 
 .cta-band { background: $peach; padding: 80px 0; }
+.cta-band .overline { color: $ink; }
 .cta-band h2 { margin: 0; font-size: 34px; color: $ink; max-width: 20em; }
 .cta-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; padding-top: 34px; }
 @media (max-width: 991px) { .cta-actions { justify-content: flex-start; } }
@@ -101,7 +102,7 @@ a { text-underline-offset: 3px; }
 
 /* ---------- News ---------- */
 .news-card { padding: 0; }
-.news-card h4 { margin: 0 0 6px; text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 600; color: $ember; }
+.news-card .news-heading { margin: 0 0 6px; text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 600; color: $ember; }
 .news-list { list-style: none; padding: 0; margin: 0; }
 .news-list li { padding: 16px 0; border-bottom: 1px solid $line; }
 .news-date { display: block; font-size: 12.5px; font-weight: 600; color: $muted; letter-spacing: .04em; text-transform: uppercase; }
@@ -158,12 +159,23 @@ a { text-underline-offset: 3px; }
 #footer { background: $ink; color: rgba(255,255,255,.72); padding: 72px 0 40px; font-size: 15px; }
 #footer a { color: #fff; }
 #footer a:hover { color: $peach; text-decoration: none; }
-#footer h5 { color: $peach; text-transform: uppercase; letter-spacing: .16em; font-size: 11.5px; font-weight: 600; margin: 6px 0 16px; }
+#footer .footer-heading { color: $peach; text-transform: uppercase; letter-spacing: .16em; font-size: 11.5px; font-weight: 600; margin: 6px 0 16px; }
 #footer li { padding: 4px 0; }
-#footer .small { color: rgba(255,255,255,.5); margin-top: 28px; }
+#footer .small { color: rgba(255,255,255,.66); margin-top: 28px; }
 #footer .small a { color: rgba(255,255,255,.75); }
 .footer-brand { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 650; font-size: 21px; margin-bottom: 16px; }
 
 /* ---------- Octicons ---------- */
 .octicon { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; }
 .member-links a, address a { white-space: nowrap; }
+
+/* ---------- Accessibility ---------- */
+.skip-link { position: absolute; left: 16px; top: -60px; z-index: 2000; background: $ink; color: #fff; padding: 10px 16px; font-weight: 600; }
+.skip-link:focus { top: 12px; color: #fff; }
+main:focus { outline: none; }
+a:focus-visible, button:focus-visible, .btn:focus-visible, [tabindex]:focus-visible { outline: 3px solid $ember; outline-offset: 3px; border-radius: 2px; box-shadow: 0 0 0 6px #fff; }
+#footer a:focus-visible, .utility-bar a:focus-visible { outline-color: $peach; box-shadow: none; }
+/* Links inside running text are underlined so they don't rely on color alone (WCAG 1.4.1). */
+main p a:not(.btn):not(.text-link), main li a, main dd a, .project-summary a, #footer p a { text-decoration: underline; text-decoration-thickness: 1px; }
+main .focus-list a, main .news-more, main .member-links a, main .work-card, main .section-link { text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

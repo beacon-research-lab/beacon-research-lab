@@ -1,13 +1,14 @@
-<div class="utility-bar hidden-xs">
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav class="utility-bar hidden-xs" aria-label="Utility">
   <div class="container">
     <span>{{ site.lab.department }} &middot; {{ site.lab.institution }}</span>
     <span class="utility-links"><a href="{{ '/openings/' | relative_url }}">Careers</a><a href="{{ '/contact/' | relative_url }}">Contact</a></span>
   </div>
-</div>
-<nav class="navbar navbar-default navbar-static-top beacon-nav" role="navigation">
+</nav>
+<nav class="navbar navbar-default navbar-static-top beacon-nav" aria-label="Main">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-expanded="false">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-controls="navbar-collapse-1" aria-expanded="false">
         <span class="sr-only">Toggle navigation</span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -23,7 +24,7 @@
         {% assign nav = "Home|/,Research|/research/,Team|/team/,Publications|/publications/,Projects|/projects/,News|/news/,Openings|/openings/" | split: "," %}
         {% for item in nav %}
           {% assign parts = item | split: "|" %}
-          <li{% if page.url == parts[1] %} class="active"{% endif %}><a href="{{ parts[1] | relative_url }}">{{ parts[0] }}</a></li>
+          <li{% if page.url == parts[1] %} class="active"{% endif %}><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
         {% endfor %}
       </ul>
     </div>

@@ -1,5 +1,5 @@
-<aside class="news-card">
-  <h4>Latest news</h4>
+<aside class="news-card" aria-labelledby="news-heading">
+  <h2 class="news-heading" id="news-heading">Latest news</h2>
   <ul class="news-list">
   {% for article in site.data.news limit: include.limit %}
     <li>

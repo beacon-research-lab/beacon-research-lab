@@ -49,3 +49,8 @@ To use a domain such as **www.beaconlab.com**, add it under **Settings → Pages
 ## License
 
 MIT, like the template it's based on. Bootstrap 3 is © Twitter, Inc. (MIT).
+
+## Accessibility
+
+The site targets **WCAG 2.2 AA**: text contrast of at least 4.5:1, links in running text are underlined, every interactive element has a visible keyboard focus ring, a "Skip to main content" link, labelled landmarks (`Utility`, `Main` navigation), `aria-current` on the active page, a logical heading order, and reduced motion for visitors who ask for it.
+When you add content, give every image meaningful `alt` text (or `alt=""` if it's decorative), and avoid putting the light orange shades behind small orange text.
