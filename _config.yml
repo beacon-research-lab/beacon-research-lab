@@ -15,7 +15,7 @@ baseurl: "/beacon-research-lab"
 
 # Lab details shown in the footer and on the Contact page
 lab:
-  pi_name: "Mark Hammond, MPH, PhD"
+  pi_name: "Mark Hammond, PhD, MPH"
   department: "College of Education"
   department_url: "https://education.uoregon.edu"
   institution: "University of Oregon"

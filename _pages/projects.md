@@ -10,6 +10,8 @@ We are grateful to the following organizations for supporting our research:
 - [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov)
 - [Centers for Disease Control and Prevention, National Center for Injury Prevention and Control](https://www.cdc.gov/injury/)
 - [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov)
+- [Centers for Medicare & Medicaid Services](https://www.cms.gov), through the [Oregon Health Authority's Rural Health Transformation Program](https://www.oregon.gov/oha/HPA/HP/Pages/rural-health-transformation.aspx)
+- [ACCESS Center, Prevention Science Institute, University of Oregon](https://psiaccesscenter.uoregon.edu/pilot-projects/)
 
 {% assign ongoing = site.data.projects | where: "ongoing", 1 %}
 {% assign past = site.data.projects | where: "ongoing", 0 %}

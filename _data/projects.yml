@@ -1,7 +1,15 @@
 # ongoing: 1 for current projects, 0 for past ones
-- title: "Linking Organization and Workforce Capacity in Oregon Schools to Youth Suicide Outcomes"
+- title: "[R01 project title]"
   period: "[Start–End years]"
   funder: "National Institute of Mental Health (NIMH), Grant 1R01MH144638-01"
+  lead: "[PI(s)]"
+  members:
+  ongoing: 1
+  summary: "[One- or two-sentence summary of the project.]"
+
+- title: "Linking Organization and Workforce Capacity in Oregon Schools to Youth Suicide Outcomes"
+  period: "[Start–End years]"
+  funder: "ACCESS Center pilot project, Prevention Science Institute, University of Oregon"
   lead: "Sunny Bai and Mark Hammond (PIs)"
   members:
   ongoing: 1
@@ -15,10 +23,18 @@
   ongoing: 1
   summary: "[One- or two-sentence summary of the lab's work on this award.]"
 
-- title: "[Project title]"
+- title: "Project AWARE (Advancing Wellness and Resiliency in Education)"
   period: "[Start–End years]"
   funder: "Substance Abuse and Mental Health Services Administration (SAMHSA), Grant H79SM086285 (UO award 13607024)"
   lead: "[Lab's role]"
   members:
   ongoing: 1
-  summary: "[One- or two-sentence summary of the lab's work on this award.]"
+  summary: "[One- or two-sentence summary of the lab's work on this award.] [SAMHSA's Project AWARE](https://www.samhsa.gov/mental-health/children-and-families/school-health/project-aware) supports school-based youth mental health awareness and connection to services."
+
+- title: "[Catalyst Award project title]"
+  period: "2026–2027"
+  funder: "Catalyst Award, federal Rural Health Transformation Program (RHTP), funded by the Centers for Medicare & Medicaid Services and administered by the Oregon Health Authority"
+  lead: "[Lab's role]"
+  members:
+  ongoing: 1
+  summary: "[One- or two-sentence summary of the project.] ([About Oregon's RHTP Catalyst Awards](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx))"

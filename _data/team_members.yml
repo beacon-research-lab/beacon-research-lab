@@ -1,6 +1,6 @@
 # group must be one of: Principal Investigator, Staff and Postdocs, PhD Students, Students
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
-- name: "Mark Hammond, MPH, PhD"
+- name: "Mark Hammond, PhD, MPH"
   group: Principal Investigator
   role: "Assistant Research Professor, College of Education, University of Oregon"
   photo: placeholder.svg
