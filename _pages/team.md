@@ -10,14 +10,14 @@ banner_photo: school_building
   We are looking for new group members. <a href="{{ '/openings/' | relative_url }}">See openings &rarr;</a>
 </div>
 
-{% assign groups = "Principal Investigator,Staff,Research Assistants,Collaborators" | split: "," %}
+{% assign groups = "Key Personnel,Research Assistants,Collaborators" | split: "," %}
 {% for group in groups %}
 {% assign people = site.data.team_members | where: "group", group %}
 {% if people.size > 0 %}
 <h2>{{ group }}</h2>
 <div class="team-grid">
 {% for member in people %}
-<div class="member-card{% if group == "Principal Investigator" %} featured{% endif %}">
+<div class="member-card{% if member.featured %} featured{% endif %}">
 <img src="{{ '/images/team/' | append: member.photo | relative_url }}" alt="Photo of {{ member.name }}" class="member-photo">
 <div>
 <h3>{{ member.name }}</h3>

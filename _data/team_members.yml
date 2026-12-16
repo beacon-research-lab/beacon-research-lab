@@ -1,8 +1,10 @@
-# group must be one of: Principal Investigator, Staff, Research Assistants, Collaborators
+# group must be one of: Key Personnel, Research Assistants, Collaborators
+# featured: true shows a person as a wide card at the top of their group (used for the PI).
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
 - name: "Mark Hammond, PhD, MPH"
-  group: Principal Investigator
-  role: "Assistant Research Professor, College of Education, University of Oregon"
+  group: Key Personnel
+  featured: true
+  role: "Principal Investigator"
   photo: placeholder.svg
   bio: "[Short biography: current position, background, research interests, notable awards.]"
   email: "mhammon5@uoregon.edu"
@@ -11,7 +13,7 @@
   orcid:
 
 - name: "Suzie Stadleman, PhD"
-  group: Staff
+  group: Key Personnel
   role: "Research Manager"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -19,7 +21,7 @@
   website:
 
 - name: "Cormac Joyce"
-  group: Staff
+  group: Key Personnel
   role: "Analytics Engineer"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
