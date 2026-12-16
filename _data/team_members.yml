@@ -3,7 +3,6 @@
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
 - name: "Mark Hammond, PhD, MPH"
   group: Key Personnel
-  featured: true
   role: "Principal Investigator"
   photo: placeholder.svg
   bio: "[Short biography: current position, background, research interests, notable awards.]"
