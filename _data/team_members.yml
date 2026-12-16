@@ -18,7 +18,9 @@
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
   email:
-  website:
+  website: "#"
+  scholar:
+  orcid:
 
 - name: "Cormac Joyce"
   group: Key Personnel
