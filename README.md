@@ -21,6 +21,7 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 | Featured publications | `_data/publist.yml` |
 | Projects and funders | `_data/projects.yml`, `_pages/projects.md` |
 | Page text | `_pages/*.md` |
+| Logos, favicon and app icons | `images/brand/` (lockup for light backgrounds, reverse lockup for dark, app icon, black mark) |
 | Colors and fonts (Mona Sans) | `_sass/_variables.scss`, `css/main.scss`, `_includes/head.html` |
 
 Placeholders are written in `[square brackets]`. Search the repo for `[` to find them.

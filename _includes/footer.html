@@ -2,10 +2,9 @@
   <div class="container">
     <div class="row">
       <div class="col-sm-5">
-        <div class="footer-brand">
-          <img src="{{ '/images/logo.svg' | relative_url }}" alt="" class="brand-logo">
-          <span>{{ site.title }}</span>
-        </div>
+        <p class="footer-brand">
+          <img src="{{ '/images/brand/beacon-lockup-reverse.svg' | relative_url }}" alt="{{ site.title }}" class="brand-lockup-reverse" width="944" height="280">
+        </p>
         <p>We are part of the <a href="{{ site.lab.department_url }}">{{ site.lab.department }}</a> at <a href="{{ site.lab.institution_url }}">{{ site.lab.institution }}</a>.</p>
         <p class="small">&copy; {{ site.time | date: '%Y' }} {{ site.title }}. Built with <a href="https://jekyllrb.com">Jekyll</a> from an open lab-website template. <a href="{{ '/aboutwebsite/' | relative_url }}">About this website</a>.</p>
       </div>
