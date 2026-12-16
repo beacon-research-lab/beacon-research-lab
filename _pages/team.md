@@ -7,7 +7,7 @@ banner_photo: school_building
 ---
 
 <div class="callout">
-  We are looking for new group members. <a href="{{ '/openings/' | relative_url }}">See openings &rarr;</a>
+  We are open to new lab members. <a href="{{ '/openings/' | relative_url }}">Apply to join &rarr;</a>
 </div>
 
 {% assign groups = "Key Personnel,Research Assistants,Collaborators" | split: "," %}
