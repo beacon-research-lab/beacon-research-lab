@@ -17,15 +17,6 @@ oregon_coast:
   profile: "https://unsplash.com/@timmossholder"
   page: "https://unsplash.com/photos/haystack-rock-at-cannon-beach-T5miyV835tI"
 
-health_center_exam_room:
-  src: "https://images.unsplash.com/photo-1682365114917-4d3fe315b2ca"
-  alt: "An empty, brightly lit exam room in a health clinic, with a paper-covered exam table and a patterned privacy curtain."
-  title: "Empty clinic exam room"
-  photographer: "fr0ggy5"
-  profile: "https://unsplash.com/@fr0ggy5"
-  page: "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-a-charger-ao2sh0uLUis"
-  position: "50% 45%"
-
 school_building:
   src: "https://images.unsplash.com/photo-1729799959058-bda08177a84c"
   alt: "A brick schoolhouse with a small cupola, surrounded by autumn trees."

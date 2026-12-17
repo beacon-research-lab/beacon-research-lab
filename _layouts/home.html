@@ -58,8 +58,14 @@ layout: default
   <div class="container">
     <p class="overline">Featured project</p>
     <article class="feature">
-      <figure class="feature-media">
-        {% include photo.html key="health_center_exam_room" class="cover" sizes="(min-width: 992px) 640px, 100vw" %}
+      <figure class="feature-media feature-logo">
+        <picture>
+          <source type="image/webp" srcset="{{ '/images/partners/oregon-sbhc-logo.webp' | relative_url }} 1x, {{ '/images/partners/oregon-sbhc-logo@2x.webp' | relative_url }} 2x">
+          <img src="{{ '/images/partners/oregon-sbhc-logo.png' | relative_url }}"
+               srcset="{{ '/images/partners/oregon-sbhc-logo.png' | relative_url }} 1x, {{ '/images/partners/oregon-sbhc-logo@2x.png' | relative_url }} 2x"
+               alt="Oregon School-Based Health Centers logo" width="411" height="218" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Logo courtesy of the Oregon Health Authority School-Based Health Center Program</figcaption>
       </figure>
       <div class="feature-body">
         <span class="status-pill">Ongoing &middot; {{ featured.kicker }}</span>

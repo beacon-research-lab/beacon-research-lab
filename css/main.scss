@@ -217,6 +217,9 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
 .feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); background: #fff; border: 1px solid $line; }
 .feature-media { position: relative; min-height: 420px; }
 .feature-media img { position: absolute; inset: 0; }
+.feature-logo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 48px 40px; border-right: 1px solid $line; }
+.feature-logo img { position: static; display: block; width: 100%; max-width: 411px; height: auto; }
+.feature-logo figcaption { color: $muted; font-size: 13px; text-align: center; }
 .feature-body { padding: 48px 44px; }
 .feature-body h2 { margin: 16px 0 20px; font-size: 30px; }
 .feature-body .project-facts { margin-bottom: 28px; }
@@ -236,6 +239,8 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
   .intro-head, .who, .feature { grid-template-columns: 1fr; gap: 28px; }
   .focus-cards, .news-cards { grid-template-columns: 1fr; gap: 28px; }
   .feature-media { min-height: 0; aspect-ratio: 16 / 9; }
+  .feature-logo { aspect-ratio: auto; padding: 40px 24px 8px; border-right: 0; }
+  .feature-logo img { max-width: 320px; }
   .feature-body { padding: 32px 24px; }
 }
 .who::before, .who::after { display: none; }
