@@ -1,5 +1,5 @@
 ---
-title: People
+title: Our People
 layout: page
 permalink: /people/
 lead: "The people behind the Beacon Research Lab."
