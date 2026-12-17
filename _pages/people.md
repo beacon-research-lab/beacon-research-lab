@@ -1,7 +1,7 @@
 ---
-title: Team
+title: Our People
 layout: page
-permalink: /team/
+permalink: /people/
 lead: "The people behind the Beacon Research Lab."
 banner_photo: school_building
 ---
@@ -10,11 +10,11 @@ banner_photo: school_building
   We are open to new lab members. <a href="{{ '/openings/' | relative_url }}">Apply to join &rarr;</a>
 </div>
 
-{% assign groups = "Key Personnel,Research Assistants,Collaborators" | split: "," %}
+{% assign groups = "Leadership,Research Team,Collaborators" | split: "," %}
 {% for group in groups %}
 {% assign people = site.data.team_members | where: "group", group %}
 {% if people.size > 0 %}
-<h2>{{ group }}</h2>
+<h2 id="{{ group | slugify }}">{{ group }}</h2>
 <div class="team-grid">
 {% for member in people %}
 <div class="member-card{% if member.featured %} featured{% endif %}">

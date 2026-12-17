@@ -15,8 +15,9 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 |---|---|
 | Lab name, tagline, email, address, department | `_config.yml` |
 | News (newest first) | `_data/news.yml` |
-| Team and alumni | `_data/team_members.yml`, `_data/alumni.yml`; photos in `images/team/` |
-| Research themes | `_data/research_themes.yml`; images in `images/research/` |
+| People and alumni | `_data/team_members.yml`, `_data/alumni.yml`; photos in `images/team/` |
+| Research themes (About page) | `_data/research_themes.yml`; images in `images/research/` |
+| Partners, funders and contracting partners (About page) | `_data/partners.yml` |
 | Publications | `_bibliography/publications.bib` (BibTeX) |
 | Featured publications | `_data/publist.yml` |
 | Projects and funders | `_data/projects.yml`, `_pages/projects.md` |
