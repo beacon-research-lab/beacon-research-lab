@@ -1,0 +1,11 @@
+{% assign orgs = site.data.partners | where: "type", include.type %}
+<ul class="org-grid" role="list">
+{% for org in orgs %}
+  <li class="org-card">
+    {% if org.logo %}<img src="{{ '/images/partners/' | append: org.logo | relative_url }}" alt="" class="org-logo">{% endif %}
+    <h3 class="org-name">{% if org.url %}<a href="{{ org.url }}" rel="noopener">{{ org.name }}</a>{% else %}{{ org.name }}{% endif %}</h3>
+    {% if org.location %}<p class="org-location">{{ org.location }}</p>{% endif %}
+    {% if org.description %}<p class="org-desc">{{ org.description }}</p>{% endif %}
+  </li>
+{% endfor %}
+</ul>

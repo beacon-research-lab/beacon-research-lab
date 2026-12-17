@@ -1,8 +1,9 @@
-# group must be one of: Key Personnel, Research Assistants, Collaborators
+# group must be one of: Leadership, Research Team, Collaborators
+# Collaborators covers co-investigators on grants and contractors (such as the analytics engineer).
 # featured: true shows a person as a wide card at the top of their group (used for the PI).
 # Put photos in images/team/ (square images look best). Leave a field empty to hide it.
 - name: "Mark Hammond, PhD, MPH"
-  group: Key Personnel
+  group: Leadership
   role: "Principal Investigator"
   photo: placeholder.svg
   bio: "[Short biography: current position, background, research interests, notable awards.]"
@@ -12,7 +13,7 @@
   orcid:
 
 - name: "Suzie Stadleman, PhD"
-  group: Key Personnel
+  group: Leadership
   role: "Research Manager"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -21,16 +22,8 @@
   scholar:
   orcid:
 
-- name: "Cormac Joyce"
-  group: Key Personnel
-  role: "Analytics Engineer"
-  photo: placeholder.svg
-  bio: "[Research focus in one or two sentences.]"
-  email:
-  website:
-
 - name: "[PhD Student Name]"
-  group: Research Assistants
+  group: Research Team
   role: "PhD Student (since [Year])"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -38,7 +31,7 @@
   website:
 
 - name: "[PhD Student Name]"
-  group: Research Assistants
+  group: Research Team
   role: "PhD Student (since [Year])"
   photo: placeholder.svg
   bio: "[Research focus in one or two sentences.]"
@@ -46,10 +39,18 @@
   website:
 
 - name: "[Student Name]"
-  group: Research Assistants
+  group: Research Team
   role: "Undergraduate Research Assistant"
   photo: placeholder.svg
   bio:
+
+- name: "Cormac Joyce"
+  group: Collaborators
+  role: "Analytics Engineer"
+  photo: placeholder.svg
+  bio: "[Research focus in one or two sentences.]"
+  email:
+  website:
 
 - name: "Sunny Bai, PhD, MPH"
   group: Collaborators

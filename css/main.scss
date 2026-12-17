@@ -99,9 +99,27 @@ a { text-underline-offset: 3px; }
 /* ---------- Cards & callouts ---------- */
 .callout { background: $blush; border: 1px solid $line; border-left: 3px solid $plum; padding: 18px 22px; margin: 28px 0; }
 .theme-card { display: flex; gap: 32px; padding: 36px 0; border-bottom: 1px solid $line; }
-.theme-card h2 { margin-top: 0; border: 0 !important; padding: 0 !important; }
+.theme-card h2, .theme-card h3 { margin-top: 0; border: 0 !important; padding: 0 !important; }
+.theme-card h3 { font-size: 26px; letter-spacing: -.015em; }
 .theme-img { width: 260px; max-width: 40%; object-fit: cover; }
 @media (max-width: 767px) { .theme-card { flex-direction: column; } .theme-img { max-width: 100%; } }
+
+/* ---------- About: on-page nav, partners and funders ---------- */
+.on-this-page { padding: 0 0 28px; margin-bottom: 8px; }
+.on-this-page ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.on-this-page a { font-weight: 600; color: $ink; border-bottom: 2px solid $rose; padding-bottom: 2px; }
+.on-this-page a:hover, .on-this-page a:focus { border-bottom-color: $plum; text-decoration: none; color: $ink; }
+.org-section { margin-top: 56px; scroll-margin-top: 24px; }
+.org-section h2 { scroll-margin-top: 24px; }
+.section-intro { color: $muted; max-width: 42em; margin-bottom: 8px; }
+.org-grid { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
+.org-card { padding: 24px 0; border-bottom: 1px solid $line; }
+.org-logo { display: block; max-height: 48px; max-width: 180px; margin-bottom: 14px; }
+.org-name { margin: 0 0 4px; font-size: 19px; line-height: 1.3; }
+.org-name a { color: $ink; border-bottom: 2px solid $rose; }
+.org-name a:hover, .org-name a:focus { color: $plum; border-bottom-color: $plum; text-decoration: none; }
+.org-location { color: $plum; font-weight: 600; font-size: 13px; letter-spacing: .02em; margin-bottom: 6px; }
+.org-desc { font-size: 15px; color: $muted; margin: 0; }
 
 /* ---------- News ---------- */
 .news-card { padding: 0; }

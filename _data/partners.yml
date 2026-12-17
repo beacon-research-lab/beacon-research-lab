@@ -1,0 +1,56 @@
+# Organizations shown on the About page.
+# type: partner (research and practice partners) or funder (funders and contracting partners).
+# description: one line about the organization or the partnership. logo: optional file in images/partners/.
+- name: "South Lane School District"
+  type: partner
+  location: "Cottage Grove, Oregon"
+  description: "Public school district serving Cottage Grove and the surrounding communities of south Lane County."
+  url: "https://www.slane.k12.or.us/"
+
+- name: "Oregon Firearm Safety Coalition"
+  type: partner
+  location: "Oregon"
+  description: "Nonpartisan coalition working to prevent firearm suicide through voluntary, community-led strategies with Oregon firearm owners."
+  url: "https://ofsc.us/"
+
+- name: "National Institute of Mental Health (NIMH)"
+  type: funder
+  location: "National Institutes of Health"
+  description: "Supports the CAMS-4Teens randomized trial of a suicide intervention in school-based health centers."
+  url: "https://www.nimh.nih.gov"
+
+- name: "Centers for Disease Control and Prevention"
+  type: funder
+  location: "National Center for Injury Prevention and Control"
+  description: "Supports our work on Oregon Comprehensive Suicide Prevention."
+  url: "https://www.cdc.gov/injury/"
+
+- name: "Substance Abuse and Mental Health Services Administration (SAMHSA)"
+  type: funder
+  location: "U.S. Department of Health and Human Services"
+  description: "Supports our Project AWARE work on school-based youth mental health and connection to services."
+  url: "https://www.samhsa.gov"
+
+- name: "Centers for Medicare & Medicaid Services"
+  type: funder
+  location: "U.S. Department of Health and Human Services"
+  description: "Funds the federal Rural Health Transformation Program, administered in Oregon by the Oregon Health Authority."
+  url: "https://www.cms.gov"
+
+- name: "Oregon Health Authority"
+  type: funder
+  location: "Salem, Oregon"
+  description: "State agency for public health and behavioral health; administers Oregon's Rural Health Transformation Program."
+  url: "https://www.oregon.gov/oha/"
+
+- name: "Oregon Department of Education"
+  type: funder
+  location: "Salem, Oregon"
+  description: "State agency that supports Oregon's school districts, early learning and student wellbeing."
+  url: "https://www.oregon.gov/ode/"
+
+- name: "ACCESS Center, Prevention Science Institute"
+  type: funder
+  location: "University of Oregon"
+  description: "Supports our pilot study linking school organization and workforce capacity to youth suicide outcomes."
+  url: "https://psiaccesscenter.uoregon.edu/pilot-projects/"

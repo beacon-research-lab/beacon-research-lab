@@ -46,7 +46,7 @@ layout: default
         {% assign icon_name = icons[forloop.index0] %}{% include icon.html name=icon_name %}
         <h3>{{ theme.title }}</h3>
         <p>{{ theme.summary }}</p>
-        <a class="text-link" href="{{ '/research/' | relative_url }}#{{ theme.key }}">Learn more<span class="sr-only"> about {{ theme.title | downcase }}</span> <span aria-hidden="true">&rarr;</span></a>
+        <a class="text-link" href="{{ '/about/' | relative_url }}#{{ theme.key }}">Learn more<span class="sr-only"> about {{ theme.title | downcase }}</span> <span aria-hidden="true">&rarr;</span></a>
       </article>
     {% endfor %}
     </div>
